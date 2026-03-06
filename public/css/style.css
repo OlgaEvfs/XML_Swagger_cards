@@ -1,0 +1,148 @@
+/*
+ * Глобальные стили и переменные в стиле DOOM / ретро-терминала
+ */
+:root {
+    --doom-red: #ffd700;
+    --doom-dark-red: #8b0000;
+    --doom-orange: #00bfff;
+    --doom-text: #fdfdfd;
+    --doom-bg: #1a1a1a;
+    --doom-border-color: #00bfff;
+    --font-family: 'Press Start 2P', cursive; /* Пиксельный шрифт */
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--doom-bg);
+    color: var(--doom-text);
+    margin: 0;
+    padding: 20px;
+    /* Добавим текстуру шума для атмосферности */
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAANklEQVR42u3OQREAAAACIPs/vFN/2wEc9gQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADg7gN4AAGjAxf1AAAAAElFTkSuQmCC');
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    border: 3px solid var(--doom-border-color);
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 15px var(--doom-red);
+}
+
+header h1 {
+    color: var(--doom-red);
+    text-align: center;
+    font-size: 1.8em;
+    text-shadow: 3px 3px 0px var(--doom-dark-red);
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: var(--doom-orange);
+    border-bottom: 2px solid var(--doom-border-color);
+    padding-bottom: 10px;
+    margin-top: 40px;
+    font-size: 1.2em;
+}
+
+/*
+ * Стили для списка игр
+ */
+#card-list-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+}
+
+.card-card {
+    border: 2px solid var(--doom-border-color);
+    padding: 15px;
+    background-color: #2b2b2b;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 10px var(--doom-red);
+}
+
+.card-card h3 {
+    color: var(--doom-red);
+    margin-top: 0;
+    font-size: 1em;
+}
+
+.card-card p {
+    margin: 8px 0;
+    font-size: 0.8em;
+    line-height: 1.6;
+}
+
+.card-card p strong {
+    color: var(--doom-orange);
+}
+
+img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+/*
+ * Стили для формы добавления игры
+ */
+#add-card-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.9em;
+    margin-bottom: 8px;
+    color: var(--doom-orange);
+}
+
+input[type="text"],
+input[type="date"],
+textarea {
+    background-color: #111;
+    border: 2px solid var(--doom-border-color);
+    color: var(--doom-text);
+    padding: 10px;
+    font-family: var(--font-family);
+    font-size: 0.8em;
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+textarea:focus {
+    border-color: var(--doom-red);
+    box-shadow: 0 0 8px var(--doom-red);
+}
+
+.doom-button {
+    background-color: #c00303;
+    color: var(--doom-text);
+    border: 2px solid var(--doom-dark-red);
+    padding: 15px;
+    font-family: var(--font-family);
+    font-size: 1em;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.2s, color 0.2s;
+    margin-top: 20px;
+}
+
+.doom-button:hover {
+    background-color: var(--doom-dark-red);
+    color: #fff;
+}

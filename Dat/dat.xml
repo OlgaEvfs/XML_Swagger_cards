@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<cards>
+  <card>
+    <id>1</id>
+    <title>Wireless Headphones</title>
+    <manufactureDate>07-15-2023</manufactureDate>
+    <description>Высококачественные беспроводные наушники с шумоподавлением.</description>
+    <category>Electronics</category>
+    <image>https://hezire.com/wp-content/uploads/2023/02/wireless-headphones.jpg</image>
+  </card>
+  <card>
+    <id>2</id>
+    <title>Smartwatch Pro</title>
+    <manufactureDate>01-10-2024</manufactureDate>
+    <description>Водонепроницаемые смарт-часы с мониторингом сердечного ритма и GPS.</description>
+    <category>Wearables</category>
+    <image>https://ir.ozone.ru/s3/multimedia-1-l/c1000/7080628017.jpg</image>
+  </card>
+  <card>
+    <id>3</id>
+    <title>Eco-friendly Water Bottle</title>
+    <manufactureDate>11-05-2022</manufactureDate>
+    <description>Многоразовая бутылка из нержавеющей стали с теплоизоляцией.</description>
+    <category>Home Lifestyle</category>
+    <image>https://www.ecomasteryproject.com/wp-content/uploads/2024/01/eco_friendly_water_bottle_trend.jpg</image>
+  </card>
+  <card>
+    <id>4</id>
+    <title>Gaming Keyboard</title>
+    <manufactureDate>05-22-2023</manufactureDate>
+    <description>Механическая клавиатура с RGB-подсветкой и программируемыми клавишами.</description>
+    <category>Computers</category>
+    <image>https://thegadgetflow.com/wp-content/uploads/2021/02/5-Best-of-the-best-gaming-keyboards-to-buy-now-featured.jpg</image>
+  </card>
+  <card>
+    <id>5</id>
+    <title>Organic Cotton T-Shirt</title>
+    <manufactureDate>03-01-2023</manufactureDate>
+    <description>Мягкая и комфортная футболка из 100% органического хлопка.</description>
+    <category>Clothing</category>
+    <image>https://buildasoil.com/cdn/shop/files/unisex-organic-cotton-t-shirt-black-front-64d40396d0983_1280x.jpg?v=1691616168</image>
+  </card>
+  <card>
+    <id>6</id>
+    <title>Bluetooth Speaker</title>
+    <manufactureDate>08-30-2023</manufactureDate>
+    <description>Портативная колонка с глубоким басом и долгим временем работы от батареи.</description>
+    <category>Electronics</category>
+    <image>https://i5.walmartimages.com/asr/5c462825-76ea-4776-8265-bd743590a8ca.5ae3c55c65970f584371f215042688b0.jpeg</image>
+  </card>
+  <card>
+    <id>7</id>
+    <title>Ceramic Coffee Mug</title>
+    <manufactureDate>10-10-2022</manufactureDate>
+    <description>Прочная керамическая кружка с хорошей теплоизоляцией.</description>
+    <category>Kitchen</category>
+    <image>https://i.etsystatic.com/36391455/r/il/375b13/4282216579/il_fullxfull.4282216579_4j8y.jpg</image>
+  </card>
+  <card>
+    <id>8</id>
+    <title>LED Desk Lamp</title>
+    <manufactureDate>2023-07-03</manufactureDate>
+    <description>Регулируемая светодиодная настольная лампа с сенсорным управлением и USB-портом.</description>
+    <category>Home Office</category>
+    <image>https://m.media-amazon.com/images/I/71u8Fow735L._AC_SL1500_.jpg</image>
+  </card>
+  <card>
+    <id>9</id>
+    <title>Fitness Tracker Band</title>
+    <manufactureDate>2023-08-21</manufactureDate>
+    <description>Легкий фитнес-браслет с мониторингом сна и подсчетом шагов.</description>
+    <category>Wearables</category>
+    <image>https://wearablefitnesstracker.com/wp-content/uploads/2020/05/fitness-tracker-band-android.jpg</image>
+  </card>
+  <card>
+    <id>10</id>
+    <title>Portable Charger</title>
+    <manufactureDate>2024-11-11</manufactureDate>
+    <description>Компактный пауэрбанк на 10 000 мАч с функцией быстрой зарядки.</description>
+    <category>Electronics</category>
+    <image>https://m.media-amazon.com/images/I/81YnDTSvpHL._AC_.jpg</image>
+  </card>
+  <card>
+    <id>11</id>
+    <title>Leather Wallet</title>
+    <manufactureDate>2022-10-07</manufactureDate>
+    <category>Тонкий кошелек из натуральной кожи с несколькими отделениями для карт.</category>
+    <description>Accessories</description>
+    <image>https://i.etsystatic.com/15980284/r/il/a484de/1597116915/il_fullxfull.1597116915_o7m1.jpg</image>
+  </card>
+  <card>
+    <id>12</id>
+    <title>Noise Cancelling Earbuds</title>
+    <manufactureDate>2023-09-29</manufactureDate>
+    <category>Беспроводные наушники с активным шумоподавлением и чистым звуком.</category>
+    <description>Electronics</description>
+    <image>https://www.bassheadspeakers.com/wp-content/uploads/2020/01/SOUNDPEATS-Dual-Driver-Noise-Cancelling-Earbuds.jpg</image>
+  </card>
+  <card>
+    <id>13</id>
+    <title>Classic Backpack</title>
+    <manufactureDate>2023-10-14</manufactureDate>
+    <category>Прочный рюкзак с мягкими отделениями для ноутбука и книг.</category>
+    <description>Bags</description>
+    <image>https://cdn.thewirecutter.com/wp-content/media/2022/09/backpacks-2048px-9904.jpg</image>
+  </card>
+  <card>
+    <id>14</id>
+    <title>Smart Home Thermostat</title>
+    <manufactureDate>2023-10-14</manufactureDate>
+    <category>Wi-Fi термостат, совместимый с Alexa и Google Assistant.</category>
+    <description>Home Automation</description>
+    <image>https://img.freepik.com/premium-photo/sleek-smart-home-thermostat-with-touchscreen-contr_1022456-315138.jpg</image>
+  </card>
+  <card>
+    <id>15</id>
+    <title>Stainless Steel Cookware Set</title>
+    <manufactureDate>2023-10-14</manufactureDate>
+    <category>Набор из 10 предметов из нержавеющей стали для любых кулинарных задач.</category>
+    <description>Kitchen</description>
+    <image>https://i5.walmartimages.com/asr/470569ed-21b1-4315-b7f1-8ff283156746.02d16122ed760fde073e3cb3ddc22455.jpeg</image>
+  </card>
+  <card>
+    <id>16</id>
+    <title>Test API Card</title>
+  </card>
+  <card>
+    <id>17</id>
+    <title>Test API Card</title>
+  </card>
+  <card>
+    <id>18</id>
+    <title>Test API Card</title>
+  </card>
+</cards>

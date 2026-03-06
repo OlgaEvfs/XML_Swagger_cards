@@ -1,0 +1,23 @@
+# Зависимости
+node_modules/
+
+# Логи и временные файлы
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.env
+.DS_Store
+
+# Результаты тестов
+coverage/
+test_data.xml
+
+# IDE (VS Code, WebStorm)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
